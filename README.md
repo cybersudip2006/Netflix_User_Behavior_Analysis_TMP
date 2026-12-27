@@ -2,8 +2,8 @@
 
 **Repository name:** `Netflix_User_Behavior_Analysis_TMP`  
 **Institution:** Government College of Engineering and Ceramic Technology  
-**Submitted By:** Sudipa Mondal — GCECTB-L26-2007-(Team Cyber Hunters) <br>
-**Department:** Computer Science and Engineering <br>
+**Submitted By:** Sudip Chakraborty — GCECTB-L26-2007-(Team Neuronuts)<br>
+**Department:** Information Technology <br>
 **Mentor:** Arijit Midya  
 
 ## Project overview
